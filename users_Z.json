@@ -184,6 +184,12 @@
 		"name": "LôiVũ",
 		"Clones": [			
 		]
+	}, 
+	   "c4cf500815686297": {
+		"active": true,
+		"name": "MEMU",
+		"Clones": [			
+		]
 	}
   }
 }
